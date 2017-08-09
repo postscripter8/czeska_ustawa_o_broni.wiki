@@ -2,6 +2,7 @@ Niniejsza strona jest zestawienie deklaracji tłumaczenia poszczególnych sekcji
 
 ---------
 
+```
 Section 1 -
 Section 2 -
 Section 3 -
@@ -99,3 +100,4 @@ Section 84 -
 Section 85 -
 Section 86 -
 Section 87 -
+```
