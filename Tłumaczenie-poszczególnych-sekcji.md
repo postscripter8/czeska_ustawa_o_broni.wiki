@@ -1,0 +1,1 @@
+Niniejsza strona jest zestawienie deklaracji tłumaczenia poszczególnych sekcji dokumentu z osobami, które zechciały się tego podjąć. Celem jest uniknięcie przypadków tłumaczenia tej samej sekcji przez kilka osób na raz.
