@@ -1,12 +1,13 @@
 |            j. angielski              |              j. polski               |               j. czeski              |
 |--------------------------------------|--------------------------------------|--------------------------------------|
-| Czech Republic                       |||
-| Ministry of the Interior             |||
-| Ministry of Defence                  |||
-| armed forces of the Czech Republic   |||
-| security forces                      |||
-| Military Intelligence Service        |||
-| armed forces or troops               |||
+| Czech Republic                       | Republika Czeska                     | Česká republika                      |
+| Ministry of the Interior             | Ministerstwo Spraw Wewnętrznych      | Ministerstvo vnitra                  |
+| Ministry of Defence                  | Ministerstwo Obrony                  | Ministerstvem obrany                 |
+| armed forces of the Czech Republic   | siły zbrojne Republiki Czeskiej      | ozbrojený sily České republiky       |
+| security forces                      | służby porządkowe                    | bezpečnostní sbory                   |
+| Military Intelligence Service        | Agencja Wywiadu Wojskowego           | Vojenské zpravodajství               |
+| armed forces or troops               | siły zbrojne i żołnierze            |ozbrojene sily anebo sbory jiných států|
 | state                                | państwo                              | stát                                 |
 | region                               | kraj                                 | kraj                                 |
 | municipality                         | gmina                                | obec                                 |
+| Czech Proof House for Firearms and Ammunition | Czeski Urząd ds. Testowania Broni i Amunicji | Český úřad pro zkoušení zbraní a střeliva |
