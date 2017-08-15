@@ -5,11 +5,11 @@ Niniejsza strona jest zestawienie deklaracji tłumaczenia poszczególnych sekcji
 ```
 Section 1 - Krzysztof Jabłoński
 Section 2 -
-Section 3 -
-Section 4 -
-Section 5 -
-Section 6 -
-Section 7 -
+Section 3 - just-browsin
+Section 4 - just-browsin
+Section 5 - just-browsin
+Section 6 - just-browsin
+Section 7 - just-browsin
 Section 8 -
 Section 9 -
 Section 10 -
@@ -66,7 +66,7 @@ Section 56 -
 Section 57 -
 Section 58 -
 Section 59 -
-Section 60 -
+Section 60 - Purpurowyserzkosmosu
 Section 61 -
 Section 62 -
 Section 63 -
