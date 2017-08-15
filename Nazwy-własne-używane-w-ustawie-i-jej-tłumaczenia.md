@@ -11,3 +11,8 @@
 | region                               | kraj                                 | kraj                                 |
 | municipality                         | gmina                                | obec                                 |
 | Czech Proof House for Firearms and Ammunition | Czeski Urząd ds. Testowania Broni i Amunicji | Český úřad pro zkoušení zbraní a střeliva |
+| European Union                       | Unia Europejska                      ||
+| European Economic Area               | Europejskiego Obszaru Ekonomicznego  ||
+| Swiss Confederation                  | Konfederacja Szwajcarska             ||
+| Member State                         | państwo członkowskie                 ||
+| Register of Forensic Experts and Interpreters | Rejestr Ekspertów Kryminalnych i Tłumaczy ||
