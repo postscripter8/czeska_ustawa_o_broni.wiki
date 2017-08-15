@@ -5,9 +5,7 @@
 | title                                | rozdział                             | díl                                  |
 | section                              | artykuł                              | §                                    |
 | (1)                                  | (1) _(paragraf)_                     | (1)                                  |
-
-|            j. angielski              |              j. polski               |               j. czeski              |
-|--------------------------------------|--------------------------------------|--------------------------------------|
+|                                      |                                      |                                      |
 | Czech Republic                       | Republika Czeska                     | Česká republika                      |
 | Ministry of the Interior             | Ministerstwo Spraw Wewnętrznych      | Ministerstvo vnitra                  |
 | Ministry of Defence                  | Ministerstwo Obrony                  | Ministerstvem obrany                 |
