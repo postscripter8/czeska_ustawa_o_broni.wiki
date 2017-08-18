@@ -21,8 +21,8 @@ Section 15 - just-browsin
 Section 16 -
 Section 17 -
 Section 18 -
-Section 19 -
-Section 20 -
+Section 19 - kozikadze
+Section 20 - kozikadze
 Section 21 -
 Section 21a -
 Section 22 -
