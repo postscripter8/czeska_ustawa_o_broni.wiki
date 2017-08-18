@@ -77,9 +77,9 @@ Section 67 -
 Section 68 -
 Section 69 -
 Section 70 -
-Section 71 -
-Section 72 -
-Section 73 -
+Section 71 - just-browsin
+Section 72 - just-browsin
+Section 73 - just-browsin
 Section 74 -
 Section 75 -
 Section 75a -
