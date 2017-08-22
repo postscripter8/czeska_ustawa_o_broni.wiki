@@ -104,7 +104,9 @@ Section 87 -
 
 ---------
 UWAGA! Poniższe sekcje zawierają najwięcej zmian w porównaniu do angielskiego tłumaczenia:
-<br/>
-20	20a	21a	29a	39a	 42a	50	50a	50b	56	57	57a	61	62	66	68	70	70a-t	73	75	75a-c	76	77	79
-<br/>
+
+
+**20	20a	21a	29a	39a	 42a	50	50a	50b	56	57	57a	61	62	66	68	70	70a-t	73	75	75a-c	76	77	79**
+
+
 Deklaracja tłumaczenia powyżej wymienionych sekcji może wiązać się z tłumaczeniem z języka czeskiego.
