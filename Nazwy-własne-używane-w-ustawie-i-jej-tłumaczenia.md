@@ -22,3 +22,14 @@
 | Swiss Confederation                  | Konfederacja Szwajcarska             ||
 | Member State                         | państwo członkowskie                 ||
 | Register of Forensic Experts and Interpreters | Rejestr Ekspertów Kryminalnych i Tłumaczy ||
+||**określenia specjalistyczne**||
+|Shooting Range Manager|Kierownik strzelania|Správce střelnice|
+||myśliwski czarny proch|černý lovecký prach|
+|| proch bezdymny|bezdýmný prach|
+|| spłonki|zápalky|
+|| pozwolenie na broń|zbrojní průkaz|
+|| licencję na broń|zbrojní licenci|
+|| świadectwo broni|průkaz zbraně|
+|| listy przewozowe dotyczące stałego wywozu, przywozu lub tranzytu broni i amunicji|
+zbrojní průvodní list pro trvalý vývoz, trvalý dovoz nebo tranzit zbraní nebo střeliva| zezwolenie na wywóz produktów, które są objęte kontrolą handlu w Czechach ze względów bezpieczeństwa|povolení k vývozu podle zákona o kontrole obchodu s výrobky, jejichž držení se v České republice omezuje z bezpečnostních důvodů|
+||Europejska Karta Broni|evropský zbrojní pas|
