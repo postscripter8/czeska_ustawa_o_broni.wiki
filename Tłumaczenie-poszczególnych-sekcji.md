@@ -3,8 +3,8 @@ Niniejsza strona jest zestawienie deklaracji tłumaczenia poszczególnych sekcji
 ---------
 
 ```
-Section 1 - Krzysztof Jabłoński
-Section 2 -
+Section 1 - postscripter8
+Section 2 - postscripter8
 Section 3 - just-browsin
 Section 4 - just-browsin
 Section 5 - just-browsin
