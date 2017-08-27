@@ -1,3 +1,5 @@
+Konwencję tłumaczenia nazw części składowych struktury aktu prawnego, tj. `part`, `title`, `section` ustalono w ramach dyskusji [tutaj](https://github.com/postscripter8/czeska_ustawa_o_broni/issues/3).
+
 |            j. angielski              |              j. polski               |               j. czeski              |
 |--------------------------------------|--------------------------------------|--------------------------------------|
 | PART                                 | CZĘŚĆ                                | ČÁST                                 |
